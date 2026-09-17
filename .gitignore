@@ -1,0 +1,9 @@
+# Folders to exclude
+.ipynb_checkpoints/
+BL.AI.U4AID24061_Assignment_1.docx
+Preprocessing_PDF.pdf
+Preprocessing_PDF_Updated.pdf
+01_kmeans_clustering.py
+02_logistic_regression.py
+03_random_forest_classifier.py
+04_linear_regression.py
