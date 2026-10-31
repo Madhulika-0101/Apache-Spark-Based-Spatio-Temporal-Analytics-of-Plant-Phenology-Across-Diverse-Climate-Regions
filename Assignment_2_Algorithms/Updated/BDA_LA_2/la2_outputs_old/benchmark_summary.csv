@@ -1,8 +1,0 @@
-metric,value
-"preprocessing_seconds (read+validate+dedup, weekly aggregation, target)",257.895
-model_selection_seconds (all models),1921.9322484002914
-model_fitting_seconds (all models),4528.847420203732
-forecasting_seconds (all models),9.876769999973476
-total_runtime_seconds (notebook start -> end),6755.798378000036
-peak_rss_mb_max_over_stages,2545.6
-process_lifetime_peak_rss_mb (OS),2560.3

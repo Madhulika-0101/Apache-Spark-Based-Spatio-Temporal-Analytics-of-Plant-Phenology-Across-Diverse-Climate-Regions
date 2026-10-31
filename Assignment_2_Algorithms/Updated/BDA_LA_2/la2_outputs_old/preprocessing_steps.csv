@@ -1,6 +1,0 @@
-step,description,rows_in,rows_out,rows_removed,pct_removed
-1,"Raw rows read from Parquet (10 sites, incl. LA-1 join fan-out)",79424044,79424044,0,0.0
-2-3,After de-duplication on uid,79424044,1433557,77990487,98.195
-6,"After mandatory-field validation (individualID, phenophaseName, date)",1433557,1433557,0,0.0
-7,After year window 2010-2030,1433557,1433557,0,0.0
-9,After business-key duplicate resolution,1433557,1427347,6210,0.433
