@@ -1,0 +1,8 @@
+stage,seconds,rss_start_mb,peak_rss_mb,rss_end_mb,notes
+02_discovery_and_row_audit,5.46,220.1,223.9,223.9,
+03_preprocessing_validation_dedup,254.212,225.9,1809.1,1291.3,"read parquet partitions, validate, de-duplicate, build 10-site subset"
+04_weekly_aggregation_and_target,3.683,1291.8,1574.8,1312.8,"weekly counts for all phenophases, selection, target series"
+06_modelling_all_sites,6461.461,1301.4,2545.6,428.0,order selection + rolling-origin fits + forecasts for 3 models
+08_metrics,1.265,438.6,457.3,457.3,
+10_figures,26.716,554.4,665.8,649.1,
+TOTAL_notebook_runtime,6755.798,,2560.3,649.1,peak_rss_mb here = OS process-lifetime peak

@@ -1,0 +1,1 @@
+site,origin_week,mase_scale,train_mean,n_train,model,horizon,target_week,actual,status,fit_warnings,fit_seconds,forecast_seconds,min_ar_root_abs,forecast_raw,forecast,lo80,hi80,lo95,hi95,abs_error,abs_scaled_error

@@ -1,0 +1,18 @@
+phenophaseName,n_sites_with_data,n_sites_eligible,median_valid_weeks,min_valid_weeks,n_sites_requested
+Open flowers,10,10,232.0,122,10
+Leaves,10,10,231.5,122,10
+Falling leaves,9,8,200.0,74,10
+Breaking leaf buds,7,7,236.0,106,10
+Increasing leaf size,7,7,236.0,106,10
+Colored leaves,9,7,218.0,74,10
+Initial growth,9,6,205.0,22,10
+Young leaves,6,3,85.5,42,10
+Breaking needle buds,4,1,49.5,16,10
+Young needles,4,1,49.5,16,10
+Open pollen cones,6,1,41.0,16,10
+Emerging needles,1,0,43.0,43,10
+Colored needles,1,0,22.0,22,10
+Falling needles,1,0,22.0,22,10
+Needles,1,0,22.0,22,10
+Fruits,1,0,21.0,21,10
+Ripe fruits,1,0,21.0,21,10

@@ -1,0 +1,244 @@
+{
+  "notebook_version": "v2",
+  "run_started_utc": "2026-10-21 05:40:37.285387+00:00",
+  "total_runtime_seconds": 6491.12,
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu_count": 12,
+    "ram_gb": 23.3,
+    "pandas": "2.2.3",
+    "numpy": "2.5.4",
+    "pyarrow": "20.0.0",
+    "statsmodels": "0.15.0"
+  },
+  "inputs": {
+    "parquet_dir": "C:\\Users\\madhu\\Downloads\\NEON_phenology_analytical",
+    "n_partitions": 419,
+    "sites_requested": [
+      "HARV",
+      "UNDE",
+      "GRSM",
+      "KONZ",
+      "CPER",
+      "CLBJ",
+      "NIWO",
+      "ONAQ",
+      "SOAP",
+      "BONA"
+    ],
+    "sites_present": [
+      "HARV",
+      "UNDE",
+      "GRSM",
+      "KONZ",
+      "CPER",
+      "CLBJ",
+      "NIWO",
+      "ONAQ",
+      "SOAP",
+      "BONA"
+    ],
+    "sites_absent": [],
+    "sites_modelled": [
+      "HARV",
+      "UNDE",
+      "GRSM",
+      "KONZ",
+      "CPER",
+      "CLBJ",
+      "NIWO",
+      "ONAQ",
+      "SOAP",
+      "BONA"
+    ],
+    "site_metadata_source": "LA-1 file C:\\Users\\madhu\\Downloads\\neon_site_metadata.csv"
+  },
+  "target": {
+    "phenophase": "Open flowers",
+    "selection_rule": "max #eligible sites, tie-break median observed weeks (selection window only)",
+    "selection_cutoff": "2023-01-02",
+    "definition": "n_yes / (n_yes + n_no); weeks without valid records = NaN"
+  },
+  "models": [
+    "Seasonal-naive",
+    "STL-ARIMA",
+    "STL-ARIMA-SF",
+    "SARIMA"
+  ],
+  "config": {
+    "PARQUET_DIR": "C:\\Users\\madhu\\Downloads\\NEON_phenology_analytical",
+    "SITE_METADATA_CSV": "C:\\Users\\madhu\\Downloads\\neon_site_metadata.csv",
+    "OUT_DIR": "la2_outputs",
+    "FIG_DIR": "la2_outputs\\figures",
+    "SITES": [
+      "HARV",
+      "UNDE",
+      "GRSM",
+      "KONZ",
+      "CPER",
+      "CLBJ",
+      "NIWO",
+      "ONAQ",
+      "SOAP",
+      "BONA"
+    ],
+    "PHENOPHASE_OVERRIDE": null,
+    "HORIZONS": [
+      1,
+      4,
+      8
+    ],
+    "SEASONAL_PERIOD": 52,
+    "YEAR_MIN": 2010,
+    "YEAR_MAX": 2030,
+    "VALID_STATUS": [
+      "missed",
+      "no",
+      "uncertain",
+      "yes"
+    ],
+    "MIN_VALID_OBS_PER_WEEK": 1,
+    "EXCLUDE_QF_FLAGGED": false,
+    "CHECK_FANOUT_CONFLICTS": true,
+    "TEST_WINDOW_WEEKS": 104,
+    "ORIGIN_STEP_WEEKS": 8,
+    "MIN_TRAIN_WEEKS": 156,
+    "MIN_VALID_TRAIN_WEEKS": 60,
+    "MIN_PREVALENCE_STD": 0.05,
+    "MIN_EVAL_N": 10,
+    "PI_LEVELS": [
+      0.8,
+      0.95
+    ],
+    "STL_SEASONAL_WINDOW": 13,
+    "STL_ROBUST": true,
+    "STL_ARIMA_CANDIDATES": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "SARIMA_CANDIDATES": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          52
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          52
+        ]
+      ],
+      [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          52
+        ]
+      ]
+    ],
+    "SARIMA_MAXITER": 50,
+    "SARIMA_ENFORCE_STATIONARITY": true,
+    "SARIMA_ENFORCE_INVERTIBILITY": true,
+    "STL_GAP_FILL_VARIANTS": {
+      "STL-ARIMA": "linear",
+      "STL-ARIMA-SF": "seasonal_profile"
+    },
+    "BOOTSTRAP_REPS": 5000,
+    "BOOTSTRAP_SEED": 42,
+    "NEAR_FULL_RANGE_WIDTH": 0.9,
+    "PEAK_THRESHOLD": 0.1,
+    "FETCH_SITE_METADATA_FROM_API": true,
+    "QUICK_MODE": false,
+    "H_MAX": 8,
+    "MODELS": [
+      "Seasonal-naive",
+      "STL-ARIMA",
+      "STL-ARIMA-SF",
+      "SARIMA"
+    ]
+  },
+  "outputs": {
+    "benchmark_models.csv": 694,
+    "benchmark_models_by_site.csv": 3186,
+    "benchmark_stages.csv": 753,
+    "benchmark_summary.csv": 399,
+    "dataset_size_reduction.csv": 966,
+    "diagnostics_error_concentration.csv": 512,
+    "feature_inventory.csv": 10801,
+    "fig01_weekly_prevalence_by_site.png": 297460,
+    "fig02_site_coverage.png": 37362,
+    "fig03_forecast_vs_actual_h1.png": 524206,
+    "fig03_forecast_vs_actual_h4.png": 520949,
+    "fig03_forecast_vs_actual_h8.png": 534354,
+    "fig04_pooled_metrics_by_horizon.png": 62448,
+    "fig05_mase_heatmap_site_model.png": 152462,
+    "fig06_interval_coverage_and_width.png": 51116,
+    "fig07_computational_benchmarks.png": 78112,
+    "fig08_paired_bootstrap_mae.png": 54923,
+    "forecast_results.csv": 310954,
+    "forecast_results.parquet": 89736,
+    "mase_scale_by_site.csv": 691,
+    "metrics_by_site_model_horizon.csv": 35375,
+    "metrics_common_origins.csv": 4085,
+    "metrics_macro_avg_sites_model_horizon.csv": 3748,
+    "metrics_pooled_model_horizon.csv": 4334,
+    "metrics_reference_benchmarks.csv": 1558,
+    "model_failures.csv": 215,
+    "neon_la2_subset_10sites.parquet": 52758609,
+    "paired_bootstrap_tests.csv": 3844,
+    "phenophase_candidates.csv": 638,
+    "phenophase_candidates_by_site.csv": 6593,
+    "preprocessing_diagnostics.csv": 588,
+    "preprocessing_log_by_partition.csv": 9339,
+    "preprocessing_steps.csv": 438,
+    "selected_model_orders.csv": 5315,
+    "sensitivity_fit_warnings.csv": 2533,
+    "site_coverage_report.csv": 2304,
+    "site_eligibility.csv": 914,
+    "status_mix_by_site.csv": 372,
+    "thin_weeks_by_site.csv": 364,
+    "weekly_counts_all_phenophases.parquet": 119856,
+    "weekly_prevalence_open_flowers.csv": 794412,
+    "weekly_prevalence_open_flowers.parquet": 52214
+  }
+}
