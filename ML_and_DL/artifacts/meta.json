@@ -1,0 +1,103 @@
+{
+  "sites": [
+    "BONA",
+    "CLBJ",
+    "CPER",
+    "GRSM",
+    "HARV",
+    "KONZ",
+    "NIWO",
+    "ONAQ",
+    "SOAP",
+    "UNDE"
+  ],
+  "tab_columns": [
+    "lag0",
+    "lag1",
+    "lag2",
+    "lag3",
+    "lag4",
+    "lag5",
+    "lag6",
+    "lag7",
+    "mean4",
+    "mean13",
+    "stale",
+    "obs_last",
+    "diff1",
+    "seas",
+    "seas_mean3",
+    "tsin",
+    "tcos",
+    "site_mean",
+    "site_BONA",
+    "site_CLBJ",
+    "site_CPER",
+    "site_GRSM",
+    "site_HARV",
+    "site_KONZ",
+    "site_NIWO",
+    "site_ONAQ",
+    "site_SOAP",
+    "site_UNDE"
+  ],
+  "n_train_samples": 2749,
+  "last_training_week": "2024-12-30",
+  "phenophase": "Open flowers",
+  "horizon_weeks": 1,
+  "lookback": 26,
+  "trained_models": [
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting",
+    "LSTM",
+    "GRU",
+    "CNN1D"
+  ],
+  "timing_s": {
+    "Ridge": 0.07662429998163134,
+    "RandomForest": 0.8811178999021649,
+    "HistGradientBoosting": 0.5836632000282407,
+    "LSTM": 12.008326999959536,
+    "GRU": 43.978651600074954,
+    "CNN1D": 13.674944400088862
+  },
+  "system": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cpu_count": 12,
+    "ram_gb": 23.3,
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true
+  },
+  "conformal_radius": {
+    "CNN1D": {
+      "80": 0.0326623334498196,
+      "95": 0.0880758551131819
+    },
+    "GRU": {
+      "80": 0.033898266088782006,
+      "95": 0.0801136493682862
+    },
+    "HistGradientBoosting": {
+      "80": 0.035700650659174604,
+      "95": 0.0929170299132624
+    },
+    "LSTM": {
+      "80": 0.0341129526495933,
+      "95": 0.0981385476435676
+    },
+    "RandomForest": {
+      "80": 0.034348951301877303,
+      "95": 0.0880373123390443
+    },
+    "Ridge": {
+      "80": 0.0431670705961142,
+      "95": 0.09408090098397309
+    }
+  }
+}

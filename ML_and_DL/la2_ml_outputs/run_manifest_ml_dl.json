@@ -1,0 +1,55 @@
+{
+  "total_runtime_s": 1652.7,
+  "peak_rss_mb_lifetime": 1186.0,
+  "system": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cpu_count": 12,
+    "ram_gb": 23.3,
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true
+  },
+  "quick": false,
+  "epochs": [
+    40,
+    12
+  ],
+  "n_points": 94,
+  "models": [
+    "CNN1D",
+    "GRU",
+    "HistGradientBoosting",
+    "LSTM",
+    "Persistence",
+    "RandomForest",
+    "Ridge",
+    "SARIMA",
+    "STL-ARIMA",
+    "STL-ARIMA-SF",
+    "Seasonal-naive"
+  ],
+  "outputs": {
+    "compute_metrics.csv": 1522,
+    "feature_importance.csv": 4055,
+    "ml01_leaderboard.png": 108648,
+    "ml02_actual_vs_predicted.png": 174492,
+    "ml03_site_forecasts.png": 459728,
+    "ml04_compute_metrics.png": 49543,
+    "ml05_scalability.png": 117218,
+    "ml06_importance_and_loss.png": 98114,
+    "ml07_interval_coverage.png": 64018,
+    "inference_benchmark.csv": 1725,
+    "leaderboard_all_models.csv": 5909,
+    "leakage_test.csv": 647,
+    "metrics_by_site.csv": 41188,
+    "ml_dl_predictions.csv": 110908,
+    "ml_dl_training_log.csv": 17398,
+    "paired_bootstrap_ml_dl.csv": 4591,
+    "run_manifest_ml_dl.json": 1297,
+    "training_scalability.csv": 1118
+  }
+}
